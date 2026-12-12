@@ -20,7 +20,7 @@ welcome:        .asciiz "Welcome to my first MIPS program!\n\n"
 namePrompt:     .asciiz "Enter your name: "
 numberPrompt:   .asciiz "Enter your favorite number: "
 helloMessage:   .asciiz "\nHello, "
-numberMessage:  .asciiz "Your favorite number is: "
+numberPrompt:   .asciiz "Enter your favorite number: "
 newline:        .asciiz "\n"
 
 # Space reserved for the name entered by the user.
